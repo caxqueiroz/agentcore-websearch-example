@@ -1,0 +1,19 @@
+# Local agent/editor state
+.claude/
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+terraform/*.tfvars
+terraform/tfplan
+*.tfplan
+crash.log
+
+# Go
+/websearch
+*.exe
+
+# Env / secrets
+.env
